@@ -1,119 +1,2323 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 | Riyadh Alwah — Yemeni Software Developer</title>
-<meta name="description" content="Riyadh Alwah (رياض علوه), known as 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — Yemeni software developer building Telegram bots, WhatsApp bots, AI integrations, API-connected systems, automation tools, and backend web applications.">
-<meta name="keywords" content="Abu Elias, 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤, Riyadh Alwah, رياض علوه, Yemeni Software Developer, Python Developer, Telegram Bot Developer, AI Developer, WhatsApp Bot Developer, Automation, FastAPI, Laravel, Flutter">
-<meta name="author" content="Riyadh Alwah">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://riyadhalwah.github.io/">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<meta property="og:type" content="website">
-<meta property="og:title" content="𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 | Riyadh Alwah — Yemeni Software Developer">
-<meta property="og:description" content="Building intelligent bots, automation systems, and software solutions. Python • Telegram Bots • WhatsApp Bots • AI • APIs">
-<meta property="og:url" content="https://riyadhalwah.github.io/">
-<meta property="og:site_name" content="𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤">
-<meta property="og:image" content="https://raw.githubusercontent.com/RiyadhAlwah/RiyadhAlwah/main/assets/profile-banner.svg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 | Riyadh Alwah">
-<meta name="twitter:description" content="Yemeni software developer — Python, Telegram bots, WhatsApp bots, AI, automation.">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Abu Elias — Riyadh Alwah | Yemeni Software Developer · Python · Telegram Bots · AI</title>
+<meta name="description" content="Abu Elias (Riyadh Alwah — رياض علوه) is a Yemeni software developer building Telegram bots, WhatsApp automation, AI-powered applications and API integrations with Python, FastAPI, Laravel and Flutter." />
+<meta name="author" content="Riyadh Alwah" />
+<meta name="keywords" content="Abu Elias, Riyadh Alwah, رياض علوه, Yemeni Software Developer, Python Developer, Telegram Bot Developer, AI Developer, WhatsApp bot, automation, FastAPI, Laravel, Flutter, REST APIs" />
+<meta name="theme-color" content="#05060a" id="meta-theme-color" />
+<meta name="color-scheme" content="dark light" />
+<link rel="canonical" href="https://riyadhalwah.github.io/" />
+<link rel="alternate" hreflang="en" href="https://riyadhalwah.github.io/?lang=en" />
+<link rel="alternate" hreflang="ar" href="https://riyadhalwah.github.io/?lang=ar" />
+<link rel="alternate" hreflang="x-default" href="https://riyadhalwah.github.io/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile" />
+<meta property="og:site_name" content="Abu Elias — Riyadh Alwah" />
+<meta property="og:title" content="Abu Elias — Riyadh Alwah | Yemeni Software Developer" />
+<meta property="og:description" content="Software developer building intelligent bots, automation systems and AI-powered applications. Python · Telegram · WhatsApp · APIs." />
+<meta property="og:url" content="https://riyadhalwah.github.io/" />
+<meta property="og:image" content="https://riyadhalwah.github.io/assets/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Abu Elias — Riyadh Alwah, Yemeni software developer" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="ar_YE" />
+<meta property="profile:first_name" content="Riyadh" />
+<meta property="profile:last_name" content="Alwah" />
+<meta property="profile:username" content="RiyadhAlwah" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Abu Elias — Riyadh Alwah | Yemeni Software Developer" />
+<meta name="twitter:description" content="Software developer building intelligent bots, automation systems and AI-powered applications." />
+<meta name="twitter:image" content="https://riyadhalwah.github.io/assets/og-image.jpg" />
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+<style>
+/* Embedded Google Fonts (self-contained): Inter, Space Grotesk, JetBrains Mono,
+   IBM Plex Sans Arabic, Noto Sans Math — latin, latin-ext, arabic subsets. */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+<style>
+/* =========================================================
+   Abu Elias — Riyadh Alwah · Portfolio
+   Plain CSS, no build step. Dark default, light theme, RTL ready.
+   ========================================================= */
+
+:root {
+  --bg: #05060a;
+  --bg-soft: #080b14;
+  --navy: #0a1024;
+  --surface: rgba(255, 255, 255, 0.045);
+  --surface-2: rgba(255, 255, 255, 0.075);
+  --stroke: rgba(255, 255, 255, 0.10);
+  --stroke-strong: rgba(255, 255, 255, 0.20);
+  --text: #eaeefb;
+  --text-soft: #c3cade;
+  --muted: #97a2ba;
+  --violet: #8b5cf6;
+  --violet-soft: #a78bfa;
+  --blue: #3b82f6;
+  --cyan: #22d3ee;
+  --grad: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 34%, #3b82f6 72%, #22d3ee 100%);
+  --grad-soft: linear-gradient(135deg, rgba(167, 139, 250, 0.22), rgba(59, 130, 246, 0.18));
+  --shadow: 0 30px 70px -34px rgba(0, 0, 0, 0.85);
+  --shadow-soft: 0 18px 40px -26px rgba(0, 0, 0, 0.7);
+  --radius: 22px;
+  --radius-sm: 14px;
+  --container: 1160px;
+  --font-display: "Space Grotesk", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="light"] {
+  --bg: #f5f7fc;
+  --bg-soft: #eef1f9;
+  --navy: #e6ebf7;
+  --surface: rgba(255, 255, 255, 0.72);
+  --surface-2: rgba(255, 255, 255, 0.92);
+  --stroke: rgba(15, 23, 42, 0.10);
+  --stroke-strong: rgba(15, 23, 42, 0.20);
+  --text: #0a1020;
+  --text-soft: #2a3550;
+  --muted: #56617a;
+  --violet: #6d28d9;
+  --violet-soft: #7c3aed;
+  --blue: #2563eb;
+  --cyan: #0891b2;
+  --grad: linear-gradient(135deg, #7c3aed 0%, #6d28d9 36%, #2563eb 74%, #0891b2 100%);
+  --shadow: 0 28px 60px -34px rgba(15, 23, 42, 0.42);
+  --shadow-soft: 0 16px 34px -24px rgba(15, 23, 42, 0.35);
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  position: relative;
+  margin: 0;
+  min-height: 100%;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text);
+  background-color: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  transition: background-color 0.5s var(--ease), color 0.5s var(--ease);
+}
+
+[lang="ar"] body,
+[lang="ar"] {
+  font-family: "IBM Plex Sans Arabic", "Noto Kufi Arabic", var(--font-body);
+}
+
+/* Arabic must not inherit Latin letter-spacing: it breaks the joins */
+[lang="ar"] .eyebrow,
+[lang="ar"] .brand-sub,
+[lang="ar"] .stat-label,
+[lang="ar"] .project-tag,
+[lang="ar"] .hero-role {
+  letter-spacing: 0.01em;
+}
+[lang="ar"] .hero-role { font-family: "IBM Plex Sans Arabic", var(--font-body); }
+[lang="ar"] .project-tag { text-transform: none; }
+
+/* small Yemen flag, drawn in CSS so it never depends on emoji fonts */
+.flag {
+  display: inline-block;
+  width: 20px;
+  height: 13px;
+  border-radius: 2.5px;
+  overflow: hidden;
+  vertical-align: -1px;
+  background: linear-gradient(#ce1126 0 33.4%, #ffffff 33.4% 66.7%, #101010 66.7% 100%);
+  box-shadow: 0 0 0 1px var(--stroke);
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+ul { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; }
+p { margin: 0; }
+button { font: inherit; color: inherit; }
+
+::selection { background: rgba(139, 92, 246, 0.35); color: #fff; }
+
+:focus-visible {
+  outline: 2px solid var(--violet-soft);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 16px;
+  top: -60px;
+  z-index: 200;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: var(--violet);
+  color: #fff;
+  font-size: 0.9rem;
+  transition: top 0.25s var(--ease);
+}
+.skip-link:focus { top: 14px; }
+
+/* ---------- background decoration ---------- */
+.bg-decor {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background:
+    radial-gradient(1100px 620px at 12% -8%, rgba(139, 92, 246, 0.26), transparent 62%),
+    radial-gradient(900px 520px at 92% 2%, rgba(59, 130, 246, 0.20), transparent 60%),
+    radial-gradient(900px 700px at 50% 104%, rgba(34, 211, 238, 0.12), transparent 66%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 55%, var(--bg) 100%);
+}
+
+[data-theme="light"] .bg-decor {
+  background:
+    radial-gradient(1100px 620px at 12% -8%, rgba(124, 58, 237, 0.16), transparent 62%),
+    radial-gradient(900px 520px at 92% 2%, rgba(37, 99, 235, 0.14), transparent 60%),
+    radial-gradient(900px 700px at 50% 104%, rgba(8, 145, 178, 0.10), transparent 66%),
+    linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 55%, var(--bg) 100%);
+}
+
+.grid-lines {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, var(--stroke) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--stroke) 1px, transparent 1px);
+  background-size: 64px 64px;
+  opacity: 0.35;
+  mask-image: radial-gradient(circle at 50% 20%, #000 0%, transparent 72%);
+  -webkit-mask-image: radial-gradient(circle at 50% 20%, #000 0%, transparent 72%);
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.55;
+  animation: float 18s var(--ease) infinite alternate;
+}
+.orb-1 {
+  width: 460px; height: 460px;
+  top: -120px; inset-inline-start: -90px;
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.65), transparent 68%);
+}
+.orb-2 {
+  width: 420px; height: 420px;
+  top: 12%; inset-inline-end: -120px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.55), transparent 68%);
+  animation-delay: -6s;
+}
+.orb-3 {
+  width: 380px; height: 380px;
+  bottom: -140px; inset-inline-start: 45%;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.42), transparent 68%);
+  animation-delay: -11s;
+}
+
+@keyframes float {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(26px, 38px, 0) scale(1.08); }
+}
+
+/* ---------- layout ---------- */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.section { padding-block: 110px; }
+.section-contact { padding-block-end: 130px; }
+
+.section-head {
+  max-width: 720px;
+  margin-block-end: 46px;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--violet-soft);
+  margin-block-end: 14px;
+}
+
+.section-title {
+  font-size: clamp(1.85rem, 3.6vw, 2.85rem);
+  margin-block-end: 16px;
+  background: linear-gradient(180deg, var(--text) 20%, var(--text-soft) 130%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section-lead {
+  color: var(--muted);
+  font-size: 1.03rem;
+  max-width: 60ch;
+}
+
+.subhead {
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- glass ---------- */
+.glass {
+  position: relative;
+  background: linear-gradient(155deg, var(--surface), rgba(255, 255, 255, 0.012));
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius);
+  backdrop-filter: blur(16px) saturate(130%);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+  box-shadow: var(--shadow-soft);
+}
+
+.card {
+  padding: 28px;
+}
+
+/* ---------- header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding-block: 14px;
+  transition: background 0.35s var(--ease), border-color 0.35s var(--ease), padding 0.35s var(--ease), backdrop-filter 0.35s var(--ease);
+  border-block-end: 1px solid transparent;
+}
+
+.site-header.scrolled {
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-block-end-color: var(--stroke);
+  padding-block: 10px;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 6px 18px rgba(139, 92, 246, 0.35));
+}
+
+.brand-text { display: grid; line-height: 1.2; }
+.brand-name {
+  font-family: var(--font-display), "Noto Sans Math";
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+.brand-sub {
+  font-size: 0.7rem;
+  color: var(--muted);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-list a {
+  display: inline-block;
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  color: var(--muted);
+  transition: color 0.25s var(--ease), background 0.25s var(--ease);
+}
+.nav-list a:hover,
+.nav-list a.active {
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  cursor: pointer;
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease);
+}
+.icon-btn:hover { transform: translateY(-2px); border-color: var(--stroke-strong); background: var(--surface-2); }
+.icon-btn svg { width: 19px; height: 19px; }
+
+.lang-label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.theme-btn .icon-moon { display: none; }
+[data-theme="light"] .theme-btn .icon-sun { display: none; }
+[data-theme="light"] .theme-btn .icon-moon { display: block; }
+
+.menu-btn { display: none; position: relative; }
+.menu-btn span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 17px;
+  height: 1.8px;
+  border-radius: 2px;
+  background: var(--text);
+  transition: transform 0.3s var(--ease);
+}
+.menu-btn span:first-child { transform: translate(-50%, calc(-50% - 3.4px)); }
+.menu-btn span:last-child { transform: translate(-50%, calc(-50% + 3.4px)); }
+.menu-btn[aria-expanded="true"] span:first-child { transform: translate(-50%, -50%) rotate(45deg); }
+.menu-btn[aria-expanded="true"] span:last-child { transform: translate(-50%, -50%) rotate(-45deg); }
+
+/* ---------- buttons ---------- */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  font-size: 0.94rem;
+  font-weight: 500;
+  font-family: var(--font-body);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease), border-color 0.28s var(--ease), background 0.28s var(--ease);
+  white-space: nowrap;
+}
+.btn svg { width: 18px; height: 18px; flex: 0 0 auto; }
+
+.btn-primary {
+  color: #fff;
+  background: var(--grad);
+  background-size: 160% 160%;
+  box-shadow: 0 14px 34px -16px rgba(124, 58, 237, 0.85);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  background-position: 100% 0;
+  box-shadow: 0 20px 44px -18px rgba(124, 58, 237, 0.95);
+}
+
+.btn-ghost {
+  color: var(--text);
+  background: var(--surface);
+  border-color: var(--stroke);
+  backdrop-filter: blur(10px);
+}
+.btn-ghost:hover {
+  transform: translateY(-2px);
+  border-color: var(--stroke-strong);
+  background: var(--surface-2);
+}
+
+.btn-sm { padding: 10px 18px; font-size: 0.86rem; }
+
+/* ---------- hero ---------- */
+.hero {
+  position: relative;
+  padding-block: 84px 96px;
+  overflow: clip;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 15px;
+  border-radius: 999px;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+  font-size: 0.82rem;
+  color: var(--text-soft);
+  margin-block-end: 22px;
+}
+.pill .flag { flex: 0 0 auto; }
+
+.pill .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34d399;
+  box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.18);
+  animation: pulse 2.6s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.20); }
+  50% { box-shadow: 0 0 0 7px rgba(52, 211, 153, 0.05); }
+}
+
+.hero-title { display: grid; gap: 10px; margin-block-end: 16px; }
+
+.hero-name {
+  font-family: "Space Grotesk", "Noto Sans Math", "DejaVu Sans", sans-serif;
+  font-size: clamp(2.5rem, 6.2vw, 4.15rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+  background: linear-gradient(120deg, #ffffff 0%, var(--violet-soft) 42%, var(--blue) 78%, var(--cyan) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+[data-theme="light"] .hero-name {
+  background: linear-gradient(120deg, #1b1140 0%, #6d28d9 45%, #2563eb 80%, #0891b2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.hero-realname {
+  font-family: var(--font-body);
+  font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
+.hero-role {
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+  color: var(--violet-soft);
+  margin-block-end: 18px;
+}
+
+.hero-quote {
+  font-size: clamp(1.05rem, 1.9vw, 1.28rem);
+  color: var(--text-soft);
+  max-width: 34ch;
+  margin-block-end: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-visual {
+  display: grid;
+  gap: 16px;
+}
+
+.terminal {
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transform: perspective(1200px) rotateX(1.4deg) rotateY(-2.2deg);
+  transition: transform 0.6s var(--ease);
+}
+.terminal:hover { transform: perspective(1200px) rotateX(0) rotateY(0); }
+
+.terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 13px 16px;
+  border-block-end: 1px solid var(--stroke);
+  background: rgba(255, 255, 255, 0.03);
+}
+.t-dot { width: 10px; height: 10px; border-radius: 50%; }
+.t-red { background: #ff5f57; }
+.t-yellow { background: #febc2e; }
+.t-green { background: #28c840; }
+.terminal-title {
+  margin-inline-start: auto;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.terminal-body {
+  padding: 20px 22px 26px;
+  font-family: var(--font-mono);
+  font-size: 0.845rem;
+  line-height: 1.95;
+  text-align: left;
+}
+[dir="rtl"] .terminal-body { text-align: left; }
+
+.t-line { white-space: pre-wrap; word-break: break-word; }
+.t-prompt { color: var(--cyan); }
+.t-cmd { color: var(--text); }
+.t-out { color: var(--muted); padding-inline-start: 14px; }
+
+.t-cursor {
+  display: inline-block;
+  width: 8px;
+  height: 15px;
+  translate: 0 2px;
+  background: var(--violet-soft);
+  animation: blink 1.1s steps(2, start) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+.chip {
+  padding: 8px 15px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+/* ---------- about ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.about-copy { display: grid; gap: 16px; color: var(--text-soft); }
+.about-copy p { font-size: 1.01rem; }
+
+.about-facts { display: grid; gap: 12px; }
+
+.fact {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  color: var(--text-soft);
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+.fact:hover { transform: translateX(4px); border-color: var(--stroke-strong); }
+[dir="rtl"] .fact:hover { transform: translateX(-4px); }
+
+.fact-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border-radius: 11px;
+  background: var(--grad-soft);
+  border: 1px solid var(--stroke);
+  color: var(--violet-soft);
+}
+.fact-icon svg { width: 19px; height: 19px; }
+
+/* ---------- skills ---------- */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(228px, 1fr));
+  gap: 16px;
+}
+
+.skill {
+  padding: 24px 22px;
+  border-radius: var(--radius-sm);
+  transition: transform 0.35s var(--ease), border-color 0.35s var(--ease), box-shadow 0.35s var(--ease), background 0.35s var(--ease);
+}
+.skill:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--violet) 45%, transparent);
+  box-shadow: 0 26px 50px -30px rgba(139, 92, 246, 0.75);
+}
+
+.skill-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  margin-block-end: 16px;
+  background: var(--grad-soft);
+  border: 1px solid var(--stroke);
+  color: var(--violet-soft);
+  transition: transform 0.35s var(--ease), color 0.35s var(--ease);
+}
+.skill:hover .skill-icon { transform: scale(1.06) rotate(-4deg); color: var(--cyan); }
+.skill-icon svg { width: 21px; height: 21px; }
+
+.skill h3 {
+  font-size: 1rem;
+  margin-block-end: 7px;
+  font-family: var(--font-display);
+}
+.skill p { font-size: 0.87rem; color: var(--muted); line-height: 1.6; }
+
+/* ---------- projects ---------- */
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-block-end: 54px;
+}
+
+.project {
+  padding: 28px;
+  display: grid;
+  gap: 14px;
+  align-content: start;
+  overflow: hidden;
+  transition: transform 0.4s var(--ease), border-color 0.4s var(--ease), box-shadow 0.4s var(--ease);
+}
+.project::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(420px 220px at 100% 0%, rgba(139, 92, 246, 0.16), transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s var(--ease);
+  pointer-events: none;
+}
+.project:hover {
+  transform: translateY(-6px);
+  border-color: color-mix(in srgb, var(--violet) 40%, transparent);
+  box-shadow: var(--shadow);
+}
+.project:hover::after { opacity: 1; }
+
+.project-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.project-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--violet-soft);
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--violet) 35%, transparent);
+  background: color-mix(in srgb, var(--violet) 12%, transparent);
+}
+
+.project-lang {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.project-lang::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cyan);
+}
+
+.project-name { font-size: 1.28rem; }
+.project-name a { transition: color 0.25s var(--ease); }
+.project-name a:hover { color: var(--violet-soft); }
+
+.project-desc { color: var(--muted); font-size: 0.95rem; }
+
+.project-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 0.84rem;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+.meta-item { display: inline-flex; align-items: center; gap: 6px; }
+.meta-item svg { width: 15px; height: 15px; }
+
+.meta-link {
+  color: var(--violet-soft);
+  font-size: 0.86rem;
+  border-block-end: 1px solid transparent;
+  transition: border-color 0.25s var(--ease);
+}
+.meta-link:hover { border-block-end-color: currentColor; }
+
+.project-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.project-topics li {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--muted);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--stroke);
+  background: var(--surface);
+}
+
+.repos-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-block-end: 20px;
+}
+
+.repos-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #34d399;
+  animation: pulse 2.6s ease-in-out infinite;
+}
+
+.repos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 16px;
+}
+
+.repo-card {
+  padding: 22px;
+  border-radius: var(--radius-sm);
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  transition: transform 0.32s var(--ease), border-color 0.32s var(--ease), box-shadow 0.32s var(--ease);
+}
+.repo-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--stroke-strong);
+  box-shadow: var(--shadow-soft);
+}
+.repo-card h4 {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 500;
+  word-break: break-word;
+}
+.repo-card p { font-size: 0.86rem; color: var(--muted); }
+.repo-foot {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.78rem;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+.repo-foot span { display: inline-flex; align-items: center; gap: 5px; }
+.repo-foot svg { width: 13px; height: 13px; }
+
+.state-msg {
+  color: var(--muted);
+  font-size: 0.92rem;
+  grid-column: 1 / -1;
+  padding: 8px 2px;
+}
+
+/* ---------- github ---------- */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-block-end: 20px;
+}
+
+.stat {
+  padding: 22px;
+  border-radius: var(--radius-sm);
+  display: grid;
+  gap: 6px;
+  transition: transform 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+.stat:hover { transform: translateY(-3px); border-color: var(--stroke-strong); }
+.stat-label {
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.stat-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3vw, 2.15rem);
+  font-weight: 600;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1.1;
+}
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.card-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px;
+  margin-block-end: 14px;
+}
+
+.activity-list { display: grid; gap: 2px; }
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+  border-block-end: 1px solid var(--stroke);
+  font-size: 0.9rem;
+  color: var(--text-soft);
+}
+.activity-item:last-child { border-block-end: 0; }
+.activity-item .a-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+  border-radius: 9px;
+  background: var(--grad-soft);
+  color: var(--violet-soft);
+}
+.activity-item .a-icon svg { width: 15px; height: 15px; }
+.activity-item .a-text { min-width: 0; }
+.activity-item .a-repo { color: var(--text); }
+.activity-item .a-count {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--violet-soft);
+  padding: 1px 7px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--violet) 30%, transparent);
+  background: color-mix(in srgb, var(--violet) 10%, transparent);
+}
+.activity-item time {
+  margin-inline-start: auto;
+  font-size: 0.76rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.card-text { color: var(--muted); font-size: 0.93rem; margin-block-end: 18px; }
+.fineprint { font-size: 0.75rem; color: var(--muted); margin-block-start: 14px; }
+
+/* ---------- contact ---------- */
+.contact-panel {
+  padding: clamp(34px, 6vw, 64px);
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  overflow: hidden;
+}
+.contact-panel::before {
+  content: "";
+  position: absolute;
+  inset: -40% 20% auto;
+  height: 320px;
+  background: radial-gradient(closest-side, rgba(139, 92, 246, 0.30), transparent 72%);
+  filter: blur(30px);
+  pointer-events: none;
+}
+.contact-panel .section-title { margin-block-end: 10px; }
+.contact-panel .section-lead { margin-block-end: 26px; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+
+/* ---------- footer ---------- */
+.site-footer {
+  border-block-start: 1px solid var(--stroke);
+  padding-block: 30px;
+}
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.footer-name { font-family: var(--font-display); color: var(--text-soft); }
+
+/* ---------- reveal animation ---------- */
+.reveal {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
+}
+html.js-ready .reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  will-change: opacity, transform;
+}
+html.js-ready .reveal.in { opacity: 1; transform: none; }
+
+.skills-grid .reveal:nth-child(2n) { transition-delay: 0.05s; }
+.skills-grid .reveal:nth-child(3n) { transition-delay: 0.1s; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1024px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 44px; }
+  .hero-visual { max-width: 620px; }
+  .about-grid { grid-template-columns: 1fr; }
+  .featured-grid { grid-template-columns: 1fr; }
+  .activity-grid { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .section { padding-block: 84px; }
+}
+
+@media (max-width: 860px) {
+  .nav {
+    position: fixed;
+    inset-block-start: 84px;
+    inset-inline: 16px;
+    padding: 12px;
+    border-radius: 20px;
+    background: color-mix(in srgb, var(--bg) 97%, transparent);
+    border: 1px solid var(--stroke);
+    backdrop-filter: blur(20px) saturate(140%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+    box-shadow: var(--shadow);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity 0.3s var(--ease), transform 0.3s var(--ease), visibility 0.3s;
+  }
+  .nav.open { opacity: 1; visibility: visible; transform: none; }
+  .nav-list { flex-direction: column; align-items: stretch; gap: 2px; }
+  .nav-list a { padding: 12px 16px; border-radius: 12px; font-size: 1rem; }
+  .menu-btn { display: inline-grid; }
+  .brand-sub { display: none; }
+}
+
+@media (max-width: 620px) {
+  .container { padding-inline: 18px; }
+  .section { padding-block: 68px; }
+  .hero { padding-block: 52px 68px; }
+  .hero-name { font-size: clamp(2.1rem, 10vw, 2.8rem); }
+  .hero-quote { max-width: none; }
+  .hero-actions .btn { flex: 1 1 auto; justify-content: center; }
+  .terminal { transform: none; }
+  .terminal-body { font-size: 0.79rem; padding: 16px 16px 22px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .card, .project, .skill, .stat { padding: 20px; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+  .brand-name { font-size: 0.94rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* ---------- print ---------- */
+@media print {
+  .bg-decor, .site-header, .hero-actions, .contact-actions { display: none !important; }
+  body { color: #000; background: #fff; }
+  .glass { border: 1px solid #ddd; box-shadow: none; backdrop-filter: none; }
+}
+</style>
+
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Riyadh Alwah","alternateName":["𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤","Abu Elias","رياض علوه"],"nationality":"Yemeni","jobTitle":"Software Developer","url":"https://riyadhalwah.github.io/","sameAs":["https://github.com/RiyadhAlwah","https://t.me/D_Y_4l","https://instagram.com/ld_y_4","https://facebook.com/DY4II"],"knowsAbout":["Python","Telegram Bots","WhatsApp Bots","Artificial Intelligence","API Integration","Automation","Backend Development","Web Applications"]}
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Riyadh Alwah",
+  "alternateName": ["Abu Elias", "𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤", "رياض علوه"],
+  "url": "https://riyadhalwah.github.io/",
+  "image": "https://github.com/RiyadhAlwah.png?size=400",
+  "jobTitle": "Software Developer",
+  "description": "Yemeni software developer building Telegram bots, WhatsApp automation, AI-powered applications and API integrations.",
+  "nationality": { "@type": "Country", "name": "Yemen" },
+  "knowsLanguage": ["Arabic", "English"],
+  "knowsAbout": [
+    "Python",
+    "Telegram Bot Development",
+    "WhatsApp Bot Development",
+    "AI Integration",
+    "REST APIs",
+    "FastAPI",
+    "Laravel",
+    "Flutter",
+    "JavaScript",
+    "SQL",
+    "Automation",
+    "Backend Development"
+  ],
+  "sameAs": ["https://github.com/RiyadhAlwah", "https://t.me/D_Y_4l", "https://instagram.com/ld_y_4", "https://facebook.com/DY4II"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Abu Elias — Riyadh Alwah",
+  "url": "https://riyadhalwah.github.io/",
+  "inLanguage": ["en", "ar"],
+  "author": { "@type": "Person", "name": "Riyadh Alwah" }
+}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+  </head>
 <body>
-<div class="bg-glow" aria-hidden="true"></div>
-<header class="nav">
-  <a class="brand" href="#top"><span class="brand-mark">AE</span><span class="brand-name">𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤</span></a>
-  <nav class="nav-links">
-    <a href="#about" data-i18n="navAbout">About</a>
-    <a href="#skills" data-i18n="navSkills">Skills</a>
-    <a href="#projects" data-i18n="navProjects">Projects</a>
-    <a href="#activity" data-i18n="navActivity">GitHub</a>
-    <a href="#contact" data-i18n="navContact">Contact</a>
-  </nav>
-  <div class="nav-actions">
-    <button id="langToggle" class="chip-btn" type="button" aria-label="Switch language">العربية</button>
-    <button id="themeToggle" class="chip-btn" type="button" aria-label="Switch theme">☀️</button>
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+<div class="bg-decor" aria-hidden="true">
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+  <span class="grid-lines"></span>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Abu Elias — Riyadh Alwah">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#a78bfa" />
+              <stop offset="0.55" stop-color="#8b5cf6" />
+              <stop offset="1" stop-color="#22d3ee" />
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="url(#brandGrad)" opacity="0.16" />
+          <rect x="1.5" y="1.5" width="45" height="45" rx="13" fill="none" stroke="url(#brandGrad)" stroke-width="1.6" />
+          <text x="24" y="31.5" text-anchor="middle" font-family="Space Grotesk, Inter, sans-serif" font-size="17" font-weight="700" fill="url(#brandGrad)">AE</text>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤</span>
+        <span class="brand-sub" data-i18n="brand.sub">Software Developer</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#github" data-i18n="nav.github">GitHub</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn lang-btn" id="langToggle" type="button" aria-label="Switch language">
+        <span class="lang-label" id="langLabel">ع</span>
+      </button>
+      <button class="icon-btn theme-btn" id="themeToggle" type="button" aria-label="Switch theme" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2" />
+          <path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6" />
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.4A8.4 8.4 0 0 1 9.6 4a8.4 8.4 0 1 0 10.4 10.4Z" />
+        </svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
-<main id="top">
-  <section class="hero reveal">
-    <img class="hero-avatar" src="https://raw.githubusercontent.com/RiyadhAlwah/RiyadhAlwah/main/assets/abu-elias-logo.svg" alt="𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — Riyadh Alwah" width="150" height="150">
-    <p class="hero-eyebrow" data-i18n="heroEyebrow">Yemeni Software Developer 🇾🇪</p>
-    <h1 class="hero-name">𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤</h1>
-    <p class="hero-real">Riyadh Alwah · رياض علوه</p>
-    <p class="hero-role" data-i18n="heroRole">Software Developer | Bot Developer | AI Enthusiast</p>
-    <p class="hero-tagline" data-i18n="heroTagline">Building intelligent bots, automation systems, and software solutions.</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="https://github.com/RiyadhAlwah" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn btn-ghost" href="https://t.me/D_Y_4l" target="_blank" rel="noopener" data-i18n="heroTelegram">Telegram</a>
-      <a class="btn btn-ghost" href="#projects" data-i18n="heroProjects">View Projects</a>
-    </div>
-    <div class="hero-stats" id="heroStats">
-      <div class="stat glass"><span class="stat-num" data-stat="repos">—</span><span class="stat-label" data-i18n="statRepos">Public Repositories</span></div>
-      <div class="stat glass"><span class="stat-num" data-stat="followers">—</span><span class="stat-label" data-i18n="statFollowers">Followers</span></div>
-      <div class="stat glass"><span class="stat-num" data-stat="following">—</span><span class="stat-label" data-i18n="statFollowing">Following</span></div>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="pill reveal">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-i18n="hero.badge">Yemeni Software Developer</span>
+          <span class="flag" aria-hidden="true"></span>
+        </p>
+        <h1 class="hero-title reveal">
+          <span class="hero-name">𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤</span>
+          <span class="hero-realname" data-i18n="hero.realname">Riyadh Alwah · رياض علوه</span>
+        </h1>
+        <p class="hero-role reveal" data-i18n="hero.role">Software Developer | Bot Developer | AI Enthusiast</p>
+        <p class="hero-quote reveal" data-i18n="hero.quote">Building intelligent bots, automation systems, and software solutions.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="https://github.com/RiyadhAlwah" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.86.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.06 10.06 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a class="btn btn-ghost" href="https://t.me/D_Y_4l" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.9 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.24.24-.44.44-.9.44l.32-4.6 8.4-7.6c.37-.32-.08-.5-.56-.18L7.4 13.2 2.9 11.8c-1-.3-1-1 .2-1.4l17.5-6.7c.8-.3 1.5.2 1.3 1.6Z"/></svg>
+            <span data-i18n="hero.btn.telegram">Telegram</span>
+          </a>
+          <a class="btn btn-ghost" href="#projects">
+            <span data-i18n="hero.btn.projects">View Projects</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="terminal glass">
+          <div class="terminal-bar">
+            <span class="t-dot t-red" aria-hidden="true"></span>
+            <span class="t-dot t-yellow" aria-hidden="true"></span>
+            <span class="t-dot t-green" aria-hidden="true"></span>
+            <span class="terminal-title">abu-elias ~ profile</span>
+          </div>
+          <div class="terminal-body" dir="ltr">
+            <p class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></p>
+            <p class="t-line t-out" data-i18n="term.whoami">Abu Elias — Riyadh Alwah (رياض علوه)</p>
+            <p class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">nationality</span></p>
+            <p class="t-line t-out"><span data-i18n="term.nationality">Yemeni</span> <span class="flag" aria-hidden="true"></span></p>
+            <p class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">stack</span></p>
+            <p class="t-line t-out">Python · FastAPI · Laravel · Flutter · JS · SQL</p>
+            <p class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">focus</span></p>
+            <p class="t-line t-out" data-i18n="term.focus">Telegram bots · WhatsApp automation · AI · APIs</p>
+            <p class="t-line"><span class="t-prompt">$</span> <span class="t-cursor" aria-hidden="true"></span></p>
+          </div>
+        </div>
+        <div class="hero-badges">
+          <span class="chip glass" data-i18n="hero.chip1">Bots &amp; automation</span>
+          <span class="chip glass" data-i18n="hero.chip2">AI integration</span>
+          <span class="chip glass" data-i18n="hero.chip3">API integrations</span>
+        </div>
+      </div>
     </div>
   </section>
-  <section id="about" class="section reveal">
-    <h2 class="section-title" data-i18n="aboutTitle">About Me</h2>
-    <div class="glass card about-card">
-      <p data-i18n="aboutP1">I'm Riyadh Alwah (رياض علوه), known as 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — a Yemeni software developer focused on Python, Telegram bots, WhatsApp automation, artificial intelligence, and API integrations.</p>
-      <p data-i18n="aboutP2">I build practical software: bots that serve real users, automation systems that remove repetitive work, and backend applications that connect services together. I also share Arabic content about AI, bots, and automation so other developers can build faster.</p>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="about.eyebrow">About</p>
+        <h2 class="section-title" data-i18n="about.title">A Yemeni developer focused on automation, bots and AI</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy glass card reveal">
+          <p data-i18n="about.p1">I am Riyadh Alwah — known online as 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — a Yemeni software developer who builds software, automation systems, Telegram bots, WhatsApp bots and AI-powered applications.</p>
+          <p data-i18n="about.p2">My work centers on Python and API integrations: connecting services together, automating repetitive flows, and putting large language models where they actually help inside a product. I also work with FastAPI and Laravel on the backend, Flutter for mobile apps, JavaScript on the front end, and SQL for data.</p>
+          <p data-i18n="about.p3">I care about software that keeps running quietly: clear structure, readable code, and bots that behave predictably when something upstream changes.</p>
+        </div>
+        <ul class="about-facts reveal">
+          <li class="glass fact">
+            <span class="fact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/></svg>
+            </span>
+            <span class="fact-text" data-i18n="about.fact1">Bots for Telegram and WhatsApp</span>
+          </li>
+          <li class="glass fact">
+            <span class="fact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6.3 6.3l2.1 2.1M15.6 15.6l2.1 2.1M17.7 6.3l-2.1 2.1M8.4 15.6l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg>
+            </span>
+            <span class="fact-text" data-i18n="about.fact2">AI-powered applications</span>
+          </li>
+          <li class="glass fact">
+            <span class="fact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7H6a2 2 0 0 0-2 2v3M15 17h3a2 2 0 0 0 2-2v-3"/><path d="M12 3v4M12 21v-4"/><circle cx="12" cy="12" r="2.4"/></svg>
+            </span>
+            <span class="fact-text" data-i18n="about.fact3">API integrations &amp; automation</span>
+          </li>
+          <li class="glass fact">
+            <span class="fact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/></svg>
+            </span>
+            <span class="fact-text" data-i18n="about.fact4">Backend &amp; mobile development</span>
+          </li>
+        </ul>
+      </div>
     </div>
   </section>
-  <section id="skills" class="section reveal">
-    <h2 class="section-title" data-i18n="skillsTitle">Skills</h2>
-    <div class="skills-grid" id="skillsGrid"></div>
-  </section>
-  <section id="projects" class="section reveal">
-    <h2 class="section-title" data-i18n="projectsTitle">Featured Projects</h2>
-    <div class="projects-grid">
-      <article class="glass card project-card">
-        <div class="project-icon">📱</div>
-        <h3>Abu Elias Routine App</h3>
-        <p data-i18n="project1Desc">Arabic Flutter app for daily routines — tasks, prayers, adhkar, fitness, habits, and reports.</p>
-        <div class="tags"><span>Flutter</span><span>Dart</span><span>Arabic</span></div>
-        <a class="project-link" href="https://github.com/RiyadhAlwah/abu-elias-routine-app" target="_blank" rel="noopener" data-i18n="viewRepo">View Repository →</a>
-      </article>
-      <article class="glass card project-card">
-        <div class="project-icon">🔌</div>
-        <h3>USDT/YER Broker API Docs</h3>
-        <p data-i18n="project2Desc">Arabic API documentation for an automated USDT ↔ Yemeni Riyal broker bot: pricing, orders, wallets, withdrawals, and notifications.</p>
-        <div class="tags"><span>API</span><span>Automation</span><span>Docs</span></div>
-        <a class="project-link" href="https://github.com/RiyadhAlwah/usdt-yer-broker-api-docs" target="_blank" rel="noopener" data-i18n="viewRepo">View Repository →</a>
-      </article>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="skills.eyebrow">Skills</p>
+        <h2 class="section-title" data-i18n="skills.title">The tools I build with</h2>
+        <p class="section-lead" data-i18n="skills.lead">Languages, frameworks and platforms I work in. No invented levels, no invented years — just the stack.</p>
+      </div>
+      <ul class="skills-grid">
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7 4 12l5 5M15 7l5 5-5 5"/></svg></span>
+          <h3>Python</h3>
+          <p data-i18n="skill.python">Bot logic, automation scripts and backend services</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21 4-9.5 9.5M21 4l-6 16-3.5-6.5L5 10l16-6Z"/></svg></span>
+          <h3 data-i18n="skill.telegram">Telegram Bot Development</h3>
+          <p data-i18n="skill.telegram.d">Commands, workflows and services delivered through Telegram</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.2 7.6L4 20.5l1.5-4.6A8.5 8.5 0 1 1 21 11.5Z"/></svg></span>
+          <h3 data-i18n="skill.whatsapp">WhatsApp Bot Development</h3>
+          <p data-i18n="skill.whatsapp.d">Multi-device WhatsApp bots with commands and plugins</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 13.8 9l5.7.2-4.5 3.5 1.6 5.5L12 15l-4.6 3.2 1.6-5.5L4.5 9.2 10.2 9 12 3.5Z"/></svg></span>
+          <h3 data-i18n="skill.ai">AI Integration</h3>
+          <p data-i18n="skill.ai.d">Language models wired into real product flows</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12h8M12 8v8"/><circle cx="12" cy="12" r="9"/></svg></span>
+          <h3 data-i18n="skill.rest">REST APIs</h3>
+          <p data-i18n="skill.rest.d">Designing, consuming and documenting HTTP APIs</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5L19.5 10H13l1-8Z"/></svg></span>
+          <h3>FastAPI</h3>
+          <p data-i18n="skill.fastapi.d">Python web services and async API backends</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5v-7Z"/><path d="M12 12v8M4 8.5 12 12l8-3.5"/></svg></span>
+          <h3>Laravel</h3>
+          <p data-i18n="skill.laravel.d">PHP applications and backend systems</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></span>
+          <h3>Flutter</h3>
+          <p data-i18n="skill.flutter.d">Cross-platform mobile apps in Dart</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16h16"/><path d="M8 15l3.5-4 3 2.5L20 8"/></svg></span>
+          <h3>JavaScript</h3>
+          <p data-i18n="skill.js.d">Interactive front ends and Node tooling</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></span>
+          <h3>SQL</h3>
+          <p data-i18n="skill.sql.d">Data modelling and queries</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>
+          <h3 data-i18n="skill.automation">Automation</h3>
+          <p data-i18n="skill.automation.d">Removing manual steps from recurring workflows</p>
+        </li>
+        <li class="skill glass reveal">
+          <span class="skill-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
+          <h3 data-i18n="skill.backend">Backend Development</h3>
+          <p data-i18n="skill.backend.d">Services, storage and the glue between systems</p>
+        </li>
+      </ul>
     </div>
-    <h3 class="subsection-title" data-i18n="allReposTitle">All Public Repositories</h3>
-    <div class="repos-grid" id="reposGrid"><p class="muted" data-i18n="loading">Loading from GitHub…</p></div>
   </section>
-  <section id="activity" class="section reveal">
-    <h2 class="section-title" data-i18n="activityTitle">GitHub Activity</h2>
-    <div class="glass card">
-      <div class="activity-list" id="activityList"><p class="muted" data-i18n="loading">Loading from GitHub…</p></div>
-      <a class="project-link" href="https://github.com/RiyadhAlwah" target="_blank" rel="noopener" data-i18n="viewProfile">View full GitHub profile →</a>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="projects.eyebrow">Projects</p>
+        <h2 class="section-title" data-i18n="projects.title">Things I have actually built</h2>
+        <p class="section-lead" data-i18n="projects.lead">Real repositories from my GitHub account. Descriptions come straight from GitHub — nothing written for show.</p>
+      </div>
+
+      <div class="featured-grid">
+        <article class="project glass reveal" data-repo-card="abu-elias-routine-app">
+          <div class="project-top">
+            <span class="project-tag" data-i18n="projects.featured">Featured</span>
+            <span class="project-lang" data-repo-lang>Dart</span>
+          </div>
+          <h3 class="project-name"><a href="https://github.com/RiyadhAlwah/abu-elias-routine-app" target="_blank" rel="noopener noreferrer">Abu Elias Routine App</a></h3>
+          <p class="project-desc" data-repo-desc data-i18n="projects.routine.fallback">Flutter app for daily routines — tasks, prayers, adhkar, habits and reports.</p>
+          <div class="project-meta">
+            <span class="meta-item" data-repo-stars><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.6 6.1.7-4.5 4.1 1.2 6L12 17l-5.4 2.9 1.2-6L3.3 9.8l6.1-.7L12 3.5Z"/></svg><span>0</span></span>
+            <span class="meta-item" data-repo-forks><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="5.5" r="2.5"/><circle cx="17" cy="5.5" r="2.5"/><circle cx="12" cy="18.5" r="2.5"/><path d="M7 8v2.5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V8M12 12.5v3.5"/></svg><span>0</span></span>
+            <a class="meta-link" href="https://github.com/RiyadhAlwah/abu-elias-routine-app" target="_blank" rel="noopener noreferrer" data-i18n="projects.source">Source code</a>
+          </div>
+          <ul class="project-topics" data-repo-topics>
+            <li>flutter</li><li>dart</li><li>arabic</li>
+          </ul>
+        </article>
+
+        <article class="project glass reveal" data-repo-card="usdt-yer-broker-api-docs">
+          <div class="project-top">
+            <span class="project-tag" data-i18n="projects.featured">Featured</span>
+            <span class="project-lang" data-repo-lang>HTML</span>
+          </div>
+          <h3 class="project-name"><a href="https://github.com/RiyadhAlwah/usdt-yer-broker-api-docs" target="_blank" rel="noopener noreferrer">USDT/YER Broker API Docs</a></h3>
+          <p class="project-desc" data-repo-desc data-i18n="projects.usdt.fallback">API documentation for an automated USDT/YER broker bot.</p>
+          <div class="project-meta">
+            <span class="meta-item" data-repo-stars><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3.5 2.6 5.6 6.1.7-4.5 4.1 1.2 6L12 17l-5.4 2.9 1.2-6L3.3 9.8l6.1-.7L12 3.5Z"/></svg><span>0</span></span>
+            <span class="meta-item" data-repo-forks><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="5.5" r="2.5"/><circle cx="17" cy="5.5" r="2.5"/><circle cx="12" cy="18.5" r="2.5"/><path d="M7 8v2.5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V8M12 12.5v3.5"/></svg><span>0</span></span>
+            <a class="meta-link" href="https://github.com/RiyadhAlwah/usdt-yer-broker-api-docs" target="_blank" rel="noopener noreferrer" data-i18n="projects.source">Source code</a>
+          </div>
+          <ul class="project-topics" data-repo-topics>
+            <li>api-documentation</li><li>telegram-bot</li><li>yemen</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="repos-head reveal">
+        <h3 class="subhead" data-i18n="projects.all">All public repositories</h3>
+        <p class="repos-note">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span data-i18n="projects.live">Live from the GitHub API</span>
+        </p>
+      </div>
+      <div class="repos-grid" id="reposGrid" aria-live="polite" aria-busy="true">
+        <p class="state-msg" id="reposState" data-i18n="projects.loading">Loading repositories…</p>
+      </div>
     </div>
   </section>
-  <section id="contact" class="section reveal">
-    <h2 class="section-title" data-i18n="contactTitle">Contact</h2>
-    <div class="contact-grid">
-      <a class="glass card contact-card" href="https://github.com/RiyadhAlwah" target="_blank" rel="noopener"><span class="contact-icon">🐙</span><strong>GitHub</strong><span class="muted">@RiyadhAlwah</span></a>
-      <a class="glass card contact-card" href="https://t.me/D_Y_4l" target="_blank" rel="noopener"><span class="contact-icon">✈️</span><strong>Telegram</strong><span class="muted">@D_Y_4l</span></a>
-      <a class="glass card contact-card" href="https://instagram.com/ld_y_4" target="_blank" rel="noopener"><span class="contact-icon">📸</span><strong>Instagram</strong><span class="muted">@ld_y_4</span></a>
-      <a class="glass card contact-card" href="https://facebook.com/DY4II" target="_blank" rel="noopener"><span class="contact-icon">📘</span><strong>Facebook</strong><span class="muted">رياض علوه</span></a>
+
+  <!-- GITHUB -->
+  <section class="section" id="github">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="gh.eyebrow">GitHub</p>
+        <h2 class="section-title" data-i18n="gh.title">Activity, pulled live</h2>
+        <p class="section-lead" data-i18n="gh.lead">Numbers below are read from the GitHub REST API when the page loads — never hardcoded.</p>
+      </div>
+
+      <div class="stats-grid reveal">
+        <div class="stat glass">
+          <span class="stat-label" data-i18n="gh.repos">Public repositories</span>
+          <span class="stat-value" id="statRepos">—</span>
+        </div>
+        <div class="stat glass">
+          <span class="stat-label" data-i18n="gh.followers">Followers</span>
+          <span class="stat-value" id="statFollowers">—</span>
+        </div>
+        <div class="stat glass">
+          <span class="stat-label" data-i18n="gh.following">Following</span>
+          <span class="stat-value" id="statFollowing">—</span>
+        </div>
+        <div class="stat glass">
+          <span class="stat-label" data-i18n="gh.since">On GitHub since</span>
+          <span class="stat-value" id="statSince">—</span>
+        </div>
+      </div>
+
+      <div class="activity-grid">
+        <div class="glass card reveal">
+          <div class="card-head">
+            <h3 class="subhead" data-i18n="gh.activity">Recent public activity</h3>
+            <a class="meta-link" href="https://github.com/RiyadhAlwah" target="_blank" rel="noopener noreferrer" data-i18n="gh.viewProfile">View profile</a>
+          </div>
+          <ul class="activity-list" id="activityList">
+            <li class="state-msg" data-i18n="gh.loading">Loading activity…</li>
+          </ul>
+        </div>
+        <div class="glass card reveal">
+          <h3 class="subhead" data-i18n="gh.contrib">Contributions</h3>
+          <p class="card-text" data-i18n="gh.contribText">The contribution graph is not exposed by the GitHub REST API, so this page links to it instead of guessing a number.</p>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/RiyadhAlwah" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="gh.openGraph">Open contribution graph</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <p class="fineprint" id="lastUpdated"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-contact" id="contact">
+    <div class="container">
+      <div class="contact-panel glass reveal">
+        <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+        <h2 class="section-title" data-i18n="contact.title">Let's talk</h2>
+        <p class="section-lead" data-i18n="contact.lead">Bots, automation or an API that needs wiring up — the places below reach me.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://t.me/D_Y_4l" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.9 19c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.24.24-.44.44-.9.44l.32-4.6 8.4-7.6c.37-.32-.08-.5-.56-.18L7.4 13.2 2.9 11.8c-1-.3-1-1 .2-1.4l17.5-6.7c.8-.3 1.5.2 1.3 1.6Z"/></svg>
+            <span data-i18n="contact.telegram">Telegram — @D_Y_4l</span>
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/RiyadhAlwah" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49v-1.7c-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.86.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.63 1.03 2.75 0 3.93-2.35 4.79-4.58 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.06 10.06 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+            <span>github.com/RiyadhAlwah</span>
+          </a>
+          <a class="btn btn-ghost" href="https://instagram.com/ld_y_4" target="_blank" rel="noopener noreferrer">
+            <span>Instagram — @ld_y_4</span>
+          </a>
+          <a class="btn btn-ghost" href="https://facebook.com/DY4II" target="_blank" rel="noopener noreferrer">
+            <span>Facebook — رياض علوه</span>
+          </a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
-<footer class="footer">
-  <p><strong>𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤</strong> — Riyadh Alwah (رياض علوه) · Yemen 🇾🇪</p>
-  <p class="muted" data-i18n="footerLine">Python • Telegram Bots • WhatsApp Bots • AI • Automation</p>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-name">𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 · <span data-i18n="footer.realname">Riyadh Alwah (رياض علوه)</span></p>
+    <p class="footer-note">© <span id="year">2026</span> · <span data-i18n="footer.built">Built with HTML, CSS and JavaScript — hosted on GitHub Pages.</span></p>
+  </div>
 </footer>
-<script src="app.js"></script>
+
+<script>
+/* =========================================================
+   i18n — English / Arabic strings
+   Every visible string lives here so the markup stays clean.
+   ========================================================= */
+window.AE_I18N = {
+  en: {
+    "meta.title": "Abu Elias — Riyadh Alwah | Yemeni Software Developer · Python · Telegram Bots · AI",
+    "meta.desc": "Abu Elias (Riyadh Alwah — رياض علوه) is a Yemeni software developer building Telegram bots, WhatsApp automation, AI-powered applications and API integrations with Python, FastAPI, Laravel and Flutter.",
+    "a11y.skip": "Skip to content",
+    "a11y.menu": "Open menu",
+    "a11y.theme": "Switch theme",
+    "a11y.lang": "Switch to Arabic",
+    "brand.sub": "Software Developer",
+
+    "nav.about": "About",
+    "nav.skills": "Skills",
+    "nav.projects": "Projects",
+    "nav.github": "GitHub",
+    "nav.contact": "Contact",
+
+    "hero.badge": "Yemeni Software Developer",
+    "hero.realname": "Riyadh Alwah · رياض علوه",
+    "hero.role": "Software Developer | Bot Developer | AI Enthusiast",
+    "hero.quote": "Building intelligent bots, automation systems, and software solutions.",
+    "hero.btn.telegram": "Telegram",
+    "hero.btn.projects": "View Projects",
+    "hero.chip1": "Bots & automation",
+    "hero.chip2": "AI integration",
+    "hero.chip3": "API integrations",
+
+    "term.whoami": "Abu Elias — Riyadh Alwah (رياض علوه)",
+    "term.nationality": "Yemeni",
+    "term.focus": "Telegram bots · WhatsApp automation · AI · APIs",
+
+    "about.eyebrow": "About",
+    "about.title": "A Yemeni developer focused on automation, bots and AI",
+    "about.p1": "I am Riyadh Alwah — known online as 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 — a Yemeni software developer who builds software, automation systems, Telegram bots, WhatsApp bots and AI-powered applications.",
+    "about.p2": "My work centers on Python and API integrations: connecting services together, automating repetitive flows, and putting large language models where they actually help inside a product. I also work with FastAPI and Laravel on the backend, Flutter for mobile apps, JavaScript on the front end, and SQL for data.",
+    "about.p3": "I care about software that keeps running quietly: clear structure, readable code, and bots that behave predictably when something upstream changes.",
+    "about.fact1": "Bots for Telegram and WhatsApp",
+    "about.fact2": "AI-powered applications",
+    "about.fact3": "API integrations & automation",
+    "about.fact4": "Backend & mobile development",
+
+    "skills.eyebrow": "Skills",
+    "skills.title": "The tools I build with",
+    "skills.lead": "Languages, frameworks and platforms I work in. No invented levels, no invented years — just the stack.",
+    "skill.python": "Bot logic, automation scripts and backend services",
+    "skill.telegram": "Telegram Bot Development",
+    "skill.telegram.d": "Commands, workflows and services delivered through Telegram",
+    "skill.whatsapp": "WhatsApp Bot Development",
+    "skill.whatsapp.d": "Multi-device WhatsApp bots with commands and plugins",
+    "skill.ai": "AI Integration",
+    "skill.ai.d": "Language models wired into real product flows",
+    "skill.rest": "REST APIs",
+    "skill.rest.d": "Designing, consuming and documenting HTTP APIs",
+    "skill.fastapi.d": "Python web services and async API backends",
+    "skill.laravel.d": "PHP applications and backend systems",
+    "skill.flutter.d": "Cross-platform mobile apps in Dart",
+    "skill.js.d": "Interactive front ends and Node tooling",
+    "skill.sql.d": "Data modelling and queries",
+    "skill.automation": "Automation",
+    "skill.automation.d": "Removing manual steps from recurring workflows",
+    "skill.backend": "Backend Development",
+    "skill.backend.d": "Services, storage and the glue between systems",
+
+    "projects.eyebrow": "Projects",
+    "projects.title": "Things I have actually built",
+    "projects.lead": "Real repositories from my GitHub account. Descriptions come straight from GitHub — nothing written for show.",
+    "projects.featured": "Featured",
+    "projects.source": "Source code",
+    "projects.routine.fallback": "Flutter app for daily routines — tasks, prayers, adhkar, habits and reports.",
+    "projects.usdt.fallback": "API documentation for an automated USDT/YER broker bot.",
+    "projects.all": "All public repositories",
+    "projects.live": "Live from the GitHub API",
+    "projects.loading": "Loading repositories…",
+    "projects.empty": "No other public repositories right now.",
+    "projects.error": "Couldn't reach the GitHub API. The repositories are still on GitHub.",
+    "projects.viewRepo": "Open on GitHub",
+
+    "gh.eyebrow": "GitHub",
+    "gh.title": "Activity, pulled live",
+    "gh.lead": "Numbers below are read from the GitHub REST API when the page loads — never hardcoded.",
+    "gh.repos": "Public repositories",
+    "gh.followers": "Followers",
+    "gh.following": "Following",
+    "gh.since": "On GitHub since",
+    "gh.activity": "Recent public activity",
+    "gh.viewProfile": "View profile",
+    "gh.loading": "Loading activity…",
+    "gh.activityEmpty": "No recent public activity.",
+    "gh.activityError": "Couldn't load activity from GitHub.",
+    "gh.contrib": "Contributions",
+    "gh.contribText": "The contribution graph is not exposed by the GitHub REST API, so this page links to it instead of guessing a number.",
+    "gh.openGraph": "Open contribution graph",
+    "gh.updated": "Updated {time}",
+    "gh.unavailable": "—",
+
+    "ev.push": "Pushed to {repo}",
+    "ev.create": "Created {repo}",
+    "ev.fork": "Forked {repo}",
+    "ev.star": "Starred {repo}",
+    "ev.issue": "Opened an issue on {repo}",
+    "ev.pr": "Pull request on {repo}",
+    "ev.release": "Released {repo}",
+    "ev.other": "Activity on {repo}",
+
+    "contact.eyebrow": "Contact",
+    "contact.title": "Let's talk",
+    "contact.lead": "Bots, automation or an API that needs wiring up — the places below reach me.",
+    "contact.telegram": "Telegram — @D_Y_4l",
+
+    "footer.realname": "Riyadh Alwah (رياض علوه)",
+    "footer.built": "Built with HTML, CSS and JavaScript — hosted on GitHub Pages."
+  },
+
+  ar: {
+    "meta.title": "أبو إلياس — رياض علوه | مطوّر برمجيات يمني · بايثون · بوتات تيليجرام · ذكاء اصطناعي",
+    "meta.desc": "أبو إلياس (رياض علوه) مطوّر برمجيات يمني يبني بوتات تيليجرام وأتمتة واتساب وتطبيقات مدعومة بالذكاء الاصطناعي وتكاملات API باستخدام بايثون وFastAPI وLaravel وFlutter.",
+    "a11y.skip": "تجاوز إلى المحتوى",
+    "a11y.menu": "فتح القائمة",
+    "a11y.theme": "تبديل المظهر",
+    "a11y.lang": "التبديل إلى الإنجليزية",
+    "brand.sub": "مطوّر برمجيات",
+
+    "nav.about": "نبذة",
+    "nav.skills": "المهارات",
+    "nav.projects": "المشاريع",
+    "nav.github": "جيت‌هب",
+    "nav.contact": "تواصل",
+
+    "hero.badge": "مطوّر برمجيات يمني",
+    "hero.realname": "رياض علوه · Riyadh Alwah",
+    "hero.role": "مطوّر برمجيات | مطوّر بوتات | مهتم بالذكاء الاصطناعي",
+    "hero.quote": "أبني بوتات ذكية وأنظمة أتمتة وحلولًا برمجية.",
+    "hero.btn.telegram": "تيليجرام",
+    "hero.btn.projects": "شاهد المشاريع",
+    "hero.chip1": "بوتات وأتمتة",
+    "hero.chip2": "تكامل الذكاء الاصطناعي",
+    "hero.chip3": "تكاملات API",
+
+    "term.whoami": "أبو إلياس — رياض علوه",
+    "term.nationality": "يمني",
+    "term.focus": "بوتات تيليجرام · أتمتة واتساب · ذكاء اصطناعي · APIs",
+
+    "about.eyebrow": "نبذة",
+    "about.title": "مطوّر يمني تركيزه على الأتمتة والبوتات والذكاء الاصطناعي",
+    "about.p1": "أنا رياض علوه — المعروف على الإنترنت بـ \u2067𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤\u2069 — مطوّر برمجيات يمني يبني البرمجيات وأنظمة الأتمتة وبوتات تيليجرام وواتساب والتطبيقات المدعومة بالذكاء الاصطناعي.",
+    "about.p2": "عملي يدور حول بايثون وتكاملات API: ربط الخدمات ببعضها، وأتمتة الخطوات المتكررة، ووضع نماذج اللغة الكبيرة حيث تفيد فعلًا داخل المنتج. أعمل كذلك على FastAPI وLaravel في الخلفية، وFlutter لتطبيقات الموبايل، وJavaScript في الواجهة، وSQL للبيانات.",
+    "about.p3": "يهمني أن يعمل البرنامج بهدوء: بنية واضحة، وكود مقروء، وبوتات تتصرّف بثبات حين يتغيّر شيء في الخدمات التي تعتمد عليها.",
+    "about.fact1": "بوتات لتيليجرام وواتساب",
+    "about.fact2": "تطبيقات مدعومة بالذكاء الاصطناعي",
+    "about.fact3": "تكاملات API وأتمتة",
+    "about.fact4": "تطوير الخلفية وتطبيقات الموبايل",
+
+    "skills.eyebrow": "المهارات",
+    "skills.title": "الأدوات التي أبني بها",
+    "skills.lead": "لغات وأطر ومنصّات أعمل بها. بلا مستويات مُختلقة، وبلا سنوات خبرة مُختلقة — فقط التقنيات.",
+    "skill.python": "منطق البوتات وسكربتات الأتمتة وخدمات الخلفية",
+    "skill.telegram": "تطوير بوتات تيليجرام",
+    "skill.telegram.d": "أوامر وتدفّقات عمل وخدمات تُقدَّم عبر تيليجرام",
+    "skill.whatsapp": "تطوير بوتات واتساب",
+    "skill.whatsapp.d": "بوتات واتساب متعددة الأجهزة بأوامر وإضافات",
+    "skill.ai": "تكامل الذكاء الاصطناعي",
+    "skill.ai.d": "نماذج لغوية موصولة بتدفّقات منتج حقيقية",
+    "skill.rest": "واجهات REST",
+    "skill.rest.d": "تصميم واستهلاك وتوثيق واجهات HTTP",
+    "skill.fastapi.d": "خدمات ويب بايثون وخلفيات API غير متزامنة",
+    "skill.laravel.d": "تطبيقات PHP وأنظمة خلفية",
+    "skill.flutter.d": "تطبيقات موبايل متعددة المنصّات بـ Dart",
+    "skill.js.d": "واجهات تفاعلية وأدوات Node",
+    "skill.sql.d": "نمذجة البيانات والاستعلامات",
+    "skill.automation": "الأتمتة",
+    "skill.automation.d": "إزالة الخطوات اليدوية من المهام المتكررة",
+    "skill.backend": "تطوير الخلفية",
+    "skill.backend.d": "الخدمات والتخزين والربط بين الأنظمة",
+
+    "projects.eyebrow": "المشاريع",
+    "projects.title": "أشياء بنيتها فعلًا",
+    "projects.lead": "مستودعات حقيقية من حسابي على جيت‌هب. الأوصاف تأتي مباشرة من جيت‌هب — لا شيء مكتوب للاستعراض.",
+    "projects.featured": "مميّز",
+    "projects.source": "الكود المصدري",
+    "projects.routine.fallback": "تطبيق Flutter للروتين اليومي — مهام وصلوات وأذكار ولياقة وتقارير.",
+    "projects.usdt.fallback": "توثيق API لبوت وسيط USDT/YER آلي.",
+    "projects.all": "كل المستودعات العامة",
+    "projects.live": "مباشر من GitHub API",
+    "projects.loading": "جارٍ تحميل المستودعات…",
+    "projects.empty": "لا توجد مستودعات عامة أخرى حاليًا.",
+    "projects.error": "تعذّر الوصول إلى GitHub API. المستودعات موجودة على جيت‌هب.",
+    "projects.viewRepo": "افتح على جيت‌هب",
+
+    "gh.eyebrow": "جيت‌هب",
+    "gh.title": "النشاط، مباشرة",
+    "gh.lead": "الأرقام أدناه تُقرأ من GitHub REST API عند تحميل الصفحة — وليست مكتوبة يدويًا.",
+    "gh.repos": "المستودعات العامة",
+    "gh.followers": "المتابِعون",
+    "gh.following": "يتابع",
+    "gh.since": "على جيت‌هب منذ",
+    "gh.activity": "النشاط العام الأخير",
+    "gh.viewProfile": "عرض الملف",
+    "gh.loading": "جارٍ تحميل النشاط…",
+    "gh.activityEmpty": "لا يوجد نشاط عام حديث.",
+    "gh.activityError": "تعذّر تحميل النشاط من جيت‌هب.",
+    "gh.contrib": "المساهمات",
+    "gh.contribText": "رسم المساهمات لا يوفّره GitHub REST API، لذلك تُربط الصفحة به بدل تخمين رقم.",
+    "gh.openGraph": "افتح رسم المساهمات",
+    "gh.updated": "آخر تحديث {time}",
+    "gh.unavailable": "—",
+
+    "ev.push": "دفع تحديثات إلى {repo}",
+    "ev.create": "أنشأ {repo}",
+    "ev.fork": "نسخ {repo}",
+    "ev.star": "أضاف نجمة إلى {repo}",
+    "ev.issue": "فتح مشكلة على {repo}",
+    "ev.pr": "طلب دمج على {repo}",
+    "ev.release": "أصدر {repo}",
+    "ev.other": "نشاط على {repo}",
+
+    "contact.eyebrow": "تواصل",
+    "contact.title": "لنتحدث",
+    "contact.lead": "بوتات أو أتمتة أو API يحتاج ربطًا — الأماكن التالية توصلك إليّ.",
+    "contact.telegram": "تيليجرام — @D_Y_4l",
+
+    "footer.realname": "رياض علوه",
+    "footer.built": "مبني بـ HTML وCSS وJavaScript — مستضاف على GitHub Pages."
+  }
+};
+</script>
+<script>
+/* =========================================================
+   Abu Elias — Riyadh Alwah · Portfolio behaviour
+   Theme + language switching, scroll effects, live GitHub data.
+   No dependencies, no build step.
+   ========================================================= */
+(function () {
+  "use strict";
+
+  var root = document.documentElement;
+  var STORE_THEME = "ae-theme";
+  var STORE_LANG = "ae-lang";
+  var GH_USER = "RiyadhAlwah";
+  var API = "https://api.github.com";
+  var CACHE_KEY = "ae-gh-cache-v2";
+  var CACHE_TTL = 30 * 60 * 1000;
+
+  var params = new URLSearchParams(window.location.search);
+
+  /* only hide reveal elements once JS is actually running */
+  root.classList.add("js-ready");
+
+  /* ---------------- helpers ---------------- */
+  function store(key, value) {
+    try { window.localStorage.setItem(key, value); } catch (e) { /* private mode */ }
+  }
+  function read(key) {
+    try { return window.localStorage.getItem(key); } catch (e) { return null; }
+  }
+  function t(key, vars) {
+    var lang = root.getAttribute("lang") || "en";
+    var dict = window.AE_I18N[lang] || window.AE_I18N.en;
+    var text = dict[key];
+    if (text == null) text = window.AE_I18N.en[key] != null ? window.AE_I18N.en[key] : key;
+    if (vars) {
+      Object.keys(vars).forEach(function (name) {
+        text = text.replace("{" + name + "}", vars[name]);
+      });
+    }
+    return text;
+  }
+
+  /* ---------------- theme ---------------- */
+  var themeMeta = document.getElementById("meta-theme-color");
+  var themeBtn = document.getElementById("themeToggle");
+
+  function applyTheme(theme) {
+    root.setAttribute("data-theme", theme);
+    if (themeMeta) themeMeta.setAttribute("content", theme === "light" ? "#f5f7fc" : "#05060a");
+    if (themeBtn) {
+      themeBtn.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
+      themeBtn.setAttribute("aria-label", t("a11y.theme"));
+    }
+  }
+
+  function initTheme() {
+    var fromUrl = params.get("theme");
+    var saved = read(STORE_THEME);
+    var preferred = fromUrl === "light" || fromUrl === "dark" ? fromUrl : saved;
+    applyTheme(preferred === "light" ? "light" : "dark");
+  }
+
+  /* ---------------- language ---------------- */
+  var langBtn = document.getElementById("langToggle");
+  var langLabel = document.getElementById("langLabel");
+  var descMeta = document.querySelector('meta[name="description"]');
+
+  function applyLang(lang) {
+    var next = lang === "ar" ? "ar" : "en";
+    root.setAttribute("lang", next);
+    root.setAttribute("dir", next === "ar" ? "rtl" : "ltr");
+
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      if (el.getAttribute("data-live") === "1") return;
+      el.textContent = t(el.getAttribute("data-i18n"));
+    });
+
+    document.title = t("meta.title");
+    if (descMeta) descMeta.setAttribute("content", t("meta.desc"));
+
+    if (langLabel) langLabel.textContent = next === "ar" ? "EN" : "ع";
+    if (langBtn) langBtn.setAttribute("aria-label", t("a11y.lang"));
+
+    var menuBtn = document.getElementById("menuToggle");
+    if (menuBtn) menuBtn.setAttribute("aria-label", t("a11y.menu"));
+
+    if (themeBtn) themeBtn.setAttribute("aria-label", t("a11y.theme"));
+
+    renderActivityCache();
+    renderUpdatedTime();
+  }
+
+  function initLang() {
+    var fromUrl = params.get("lang");
+    var saved = read(STORE_LANG);
+    var preferred = fromUrl === "ar" || fromUrl === "en" ? fromUrl : saved;
+    applyLang(preferred === "ar" ? "ar" : "en");
+  }
+
+  /* ---------------- header + menu ---------------- */
+  var header = document.getElementById("siteHeader");
+  var nav = document.getElementById("primaryNav");
+  var menuBtn = document.getElementById("menuToggle");
+
+  function onScroll() {
+    if (!header) return;
+    header.classList.toggle("scrolled", window.scrollY > 12);
+  }
+
+  function closeMenu() {
+    if (!nav || !menuBtn) return;
+    nav.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+  }
+
+  if (menuBtn && nav) {
+    menuBtn.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    nav.addEventListener("click", function (event) {
+      if (event.target.closest("a")) closeMenu();
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeMenu();
+    });
+    document.addEventListener("click", function (event) {
+      if (!nav.classList.contains("open")) return;
+      if (nav.contains(event.target) || menuBtn.contains(event.target)) return;
+      closeMenu();
+    });
+  }
+
+  /* ---------------- reveal on scroll ---------------- */
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function initReveal() {
+    var items = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window) || reduceMotion) {
+      items.forEach(function (el) { el.classList.add("in"); });
+      return;
+    }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    items.forEach(function (el) { observer.observe(el); });
+
+    /* safety net: if the observer never fires (embedded browsers, print, odd
+       scroll containers) nothing stays invisible */
+    window.setTimeout(function () {
+      items.forEach(function (el) {
+        var box = el.getBoundingClientRect();
+        if (box.top < window.innerHeight * 1.2) el.classList.add("in");
+      });
+    }, 2200);
+  }
+
+  /* ---------------- active nav link ---------------- */
+  function initActiveNav() {
+    var links = Array.prototype.slice.call(document.querySelectorAll(".nav-list a"));
+    var sections = links
+      .map(function (link) { return document.querySelector(link.getAttribute("href")); })
+      .filter(Boolean);
+    if (!sections.length || !("IntersectionObserver" in window)) return;
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var match = links.filter(function (link) {
+          return link.getAttribute("href") === "#" + entry.target.id;
+        })[0];
+        if (!match) return;
+        if (entry.isIntersecting) {
+          links.forEach(function (link) { link.classList.toggle("active", link === match); });
+        } else {
+          match.classList.remove("active");
+        }
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    sections.forEach(function (section) { observer.observe(section); });
+  }
+
+  /* ---------------- GitHub data ---------------- */
+  var state = {
+    reposGrid: document.getElementById("reposGrid"),
+    reposState: document.getElementById("reposState"),
+    statRepos: document.getElementById("statRepos"),
+    statFollowers: document.getElementById("statFollowers"),
+    statFollowing: document.getElementById("statFollowing"),
+    statSince: document.getElementById("statSince"),
+    activityList: document.getElementById("activityList"),
+    lastUpdated: document.getElementById("lastUpdated")
+  };
+
+  var ghData = null;
+
+  function readCache() {
+    try {
+      var raw = window.localStorage.getItem(CACHE_KEY);
+      if (!raw) return null;
+      var parsed = JSON.parse(raw);
+      if (!parsed || !parsed.fetchedAt || Date.now() - parsed.fetchedAt > CACHE_TTL) return null;
+      return parsed;
+    } catch (e) { return null; }
+  }
+
+  function writeCache(data) {
+    try { window.localStorage.setItem(CACHE_KEY, JSON.stringify(data)); } catch (e) { /* quota */ }
+  }
+
+  function getJSON(url) {
+    return fetch(url, { headers: { Accept: "application/vnd.github+json" } }).then(function (res) {
+      if (!res.ok) throw new Error("GitHub API " + res.status + " for " + url);
+      return res.json();
+    });
+  }
+
+  function loadGitHub() {
+    var cached = readCache();
+    if (cached) {
+      ghData = cached;
+      renderAll();
+      return Promise.resolve();
+    }
+    return Promise.allSettled([
+      getJSON(API + "/users/" + GH_USER),
+      getJSON(API + "/users/" + GH_USER + "/repos?per_page=100&sort=updated"),
+      getJSON(API + "/users/" + GH_USER + "/events/public?per_page=20")
+    ]).then(function (results) {
+      var user = results[0].status === "fulfilled" ? results[0].value : null;
+      var repos = results[1].status === "fulfilled" ? results[1].value : null;
+      var events = results[2].status === "fulfilled" ? results[2].value : null;
+      ghData = { user: user, repos: repos, events: events, fetchedAt: Date.now() };
+      if (user || repos) writeCache(ghData);
+      renderAll();
+    }).catch(function () {
+      renderAll();
+    });
+  }
+
+  function fmtNumber(value) {
+    if (value == null || isNaN(value)) return t("gh.unavailable");
+    return new Intl.NumberFormat("en-US").format(value);
+  }
+
+  function relativeTime(iso) {
+    var then = new Date(iso).getTime();
+    if (isNaN(then)) return "";
+    var diff = Math.round((then - Date.now()) / 1000);
+    var units = [
+      ["year", 31536000], ["month", 2592000], ["week", 604800],
+      ["day", 86400], ["hour", 3600], ["minute", 60]
+    ];
+    var locale = root.getAttribute("lang") === "ar" ? "ar" : "en";
+    try {
+      var rtf = new Intl.RelativeTimeFormat(locale, { numeric: "auto" });
+      for (var i = 0; i < units.length; i++) {
+        var amount = diff / units[i][1];
+        if (Math.abs(amount) >= 1) return rtf.format(Math.round(amount), units[i][0]);
+      }
+      return rtf.format(diff, "second");
+    } catch (e) {
+      return new Date(iso).toLocaleDateString();
+    }
+  }
+
+  function repoCard(repo) {
+    var card = document.createElement("a");
+    card.className = "repo-card glass reveal in";
+    card.href = repo.html_url;
+    card.target = "_blank";
+    card.rel = "noopener noreferrer";
+    card.setAttribute("aria-label", repo.name + " — " + t("projects.viewRepo"));
+
+    var title = document.createElement("h4");
+    title.textContent = repo.name;
+    card.appendChild(title);
+
+    if (repo.description) {
+      var desc = document.createElement("p");
+      desc.textContent = repo.description;
+      card.appendChild(desc);
+    }
+
+    var foot = document.createElement("div");
+    foot.className = "repo-foot";
+
+    if (repo.language) {
+      var lang = document.createElement("span");
+      lang.textContent = repo.language;
+      foot.appendChild(lang);
+    }
+    var stars = document.createElement("span");
+    stars.textContent = "★ " + fmtNumber(repo.stargazers_count);
+    foot.appendChild(stars);
+
+    var forks = document.createElement("span");
+    forks.textContent = "⑂ " + fmtNumber(repo.forks_count);
+    foot.appendChild(forks);
+
+    if (repo.updated_at) {
+      var updated = document.createElement("span");
+      updated.textContent = relativeTime(repo.updated_at);
+      foot.appendChild(updated);
+    }
+
+    card.appendChild(foot);
+    return card;
+  }
+
+  function renderStats() {
+    var user = ghData && ghData.user;
+    if (!user) {
+      if (state.statRepos) state.statRepos.textContent = t("gh.unavailable");
+      if (state.statFollowers) state.statFollowers.textContent = t("gh.unavailable");
+      if (state.statFollowing) state.statFollowing.textContent = t("gh.unavailable");
+      if (state.statSince) state.statSince.textContent = t("gh.unavailable");
+      return;
+    }
+    if (state.statRepos) state.statRepos.textContent = fmtNumber(user.public_repos);
+    if (state.statFollowers) state.statFollowers.textContent = fmtNumber(user.followers);
+    if (state.statFollowing) state.statFollowing.textContent = fmtNumber(user.following);
+    if (state.statSince) {
+      var year = user.created_at ? new Date(user.created_at).getFullYear() : null;
+      state.statSince.textContent = year ? String(year) : t("gh.unavailable");
+    }
+  }
+
+  function renderPinned() {
+    var repos = (ghData && ghData.repos) || [];
+    document.querySelectorAll("[data-repo-card]").forEach(function (card) {
+      var name = card.getAttribute("data-repo-card");
+      var repo = repos.filter(function (item) { return item.name === name; })[0];
+      if (!repo) return;
+
+      var descEl = card.querySelector("[data-repo-desc]");
+      if (descEl && repo.description) {
+        descEl.textContent = repo.description;
+        descEl.setAttribute("data-live", "1");
+      }
+      var langEl = card.querySelector("[data-repo-lang]");
+      if (langEl && repo.language) langEl.textContent = repo.language;
+
+      var starsEl = card.querySelector("[data-repo-stars] span");
+      if (starsEl) starsEl.textContent = fmtNumber(repo.stargazers_count);
+      var forksEl = card.querySelector("[data-repo-forks] span");
+      if (forksEl) forksEl.textContent = fmtNumber(repo.forks_count);
+
+      var topicsEl = card.querySelector("[data-repo-topics]");
+      if (topicsEl && repo.topics && repo.topics.length) {
+        topicsEl.textContent = "";
+        repo.topics.slice(0, 5).forEach(function (topic) {
+          var li = document.createElement("li");
+          li.textContent = topic;
+          topicsEl.appendChild(li);
+        });
+      }
+    });
+  }
+
+  function renderRepos() {
+    var grid = state.reposGrid;
+    if (!grid) return;
+    var repos = ghData && ghData.repos;
+
+    if (!repos) {
+      grid.setAttribute("aria-busy", "false");
+      grid.innerHTML = "";
+      var error = document.createElement("p");
+      error.className = "state-msg";
+      error.textContent = t("projects.error");
+      var link = document.createElement("a");
+      link.className = "meta-link";
+      link.href = "https://github.com/" + GH_USER + "?tab=repositories";
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "github.com/" + GH_USER;
+      error.appendChild(document.createTextNode(" "));
+      error.appendChild(link);
+      grid.appendChild(error);
+      return;
+    }
+
+    var visible = repos.filter(function (repo) {
+      if (repo.fork) return false;
+      if (repo.name.toLowerCase() === GH_USER.toLowerCase()) return false; /* profile repo */
+      return true;
+    });
+
+    grid.setAttribute("aria-busy", "false");
+    grid.innerHTML = "";
+
+    if (!visible.length) {
+      var empty = document.createElement("p");
+      empty.className = "state-msg";
+      empty.textContent = t("projects.empty");
+      grid.appendChild(empty);
+      return;
+    }
+
+    visible.forEach(function (repo) { grid.appendChild(repoCard(repo)); });
+  }
+
+  var EVENTS = {
+    PushEvent: "ev.push",
+    CreateEvent: "ev.create",
+    ForkEvent: "ev.fork",
+    WatchEvent: "ev.star",
+    IssuesEvent: "ev.issue",
+    PullRequestEvent: "ev.pr",
+    ReleaseEvent: "ev.release"
+  };
+
+  function renderActivity() {
+    var list = state.activityList;
+    if (!list) return;
+    var events = ghData && ghData.events;
+
+    list.innerHTML = "";
+
+    if (!events) {
+      var err = document.createElement("li");
+      err.className = "state-msg";
+      err.textContent = t("gh.activityError");
+      list.appendChild(err);
+      return;
+    }
+    if (!events.length) {
+      var none = document.createElement("li");
+      none.className = "state-msg";
+      none.textContent = t("gh.activityEmpty");
+      list.appendChild(none);
+      return;
+    }
+
+    /* GitHub often returns several pushes to the same repo in one day —
+       collapse them into a single row with a count instead of repeating it */
+    var rows = [];
+    events.forEach(function (event) {
+      var repoName = event.repo && event.repo.name ? event.repo.name.replace(GH_USER + "/", "") : "";
+      var day = (event.created_at || "").slice(0, 10);
+      var key = event.type + "|" + repoName + "|" + day;
+      var last = rows[rows.length - 1];
+      if (last && last.key === key) {
+        last.count += 1;
+      } else {
+        rows.push({ key: key, type: event.type, repo: repoName, at: event.created_at, count: 1 });
+      }
+    });
+
+    rows.slice(0, 6).forEach(function (event) {
+      var item = document.createElement("li");
+      item.className = "activity-item";
+
+      var icon = document.createElement("span");
+      icon.className = "a-icon";
+      icon.setAttribute("aria-hidden", "true");
+      icon.innerHTML = event.type === "PushEvent"
+        ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>'
+        : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>';
+
+      var text = document.createElement("span");
+      text.className = "a-text";
+      text.textContent = t(EVENTS[event.type] || "ev.other", { repo: event.repo });
+
+      var count = null;
+      if (event.count > 1) {
+        count = document.createElement("span");
+        count.className = "a-count";
+        count.setAttribute("dir", "ltr");
+        count.textContent = "\u00d7" + event.count;
+      }
+
+      var time = document.createElement("time");
+      time.dateTime = event.at || "";
+      time.textContent = relativeTime(event.at);
+
+      item.appendChild(icon);
+      item.appendChild(text);
+      if (count) item.appendChild(count);
+      item.appendChild(time);
+      list.appendChild(item);
+    });
+  }
+
+  function renderUpdatedTime() {
+    if (!state.lastUpdated) return;
+    if (!ghData || !ghData.fetchedAt) {
+      state.lastUpdated.textContent = "";
+      return;
+    }
+    var locale = root.getAttribute("lang") === "ar" ? "ar" : "en";
+    var time = new Date(ghData.fetchedAt).toLocaleString(locale, {
+      day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"
+    });
+    state.lastUpdated.textContent = t("gh.updated", { time: time });
+  }
+
+  /* re-render the pieces whose text is language dependent */
+  function renderActivityCache() {
+    if (!ghData) return;
+    renderActivity();
+    renderRepos();
+  }
+
+  function renderAll() {
+    renderStats();
+    renderPinned();
+    renderRepos();
+    renderActivity();
+    renderUpdatedTime();
+  }
+
+  /* ---------------- boot ---------------- */
+  initTheme();
+  initLang();
+  onScroll();
+  initReveal();
+  initActiveNav();
+
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+      applyTheme(next);
+      store(STORE_THEME, next);
+    });
+  }
+
+  if (langBtn) {
+    langBtn.addEventListener("click", function () {
+      var next = root.getAttribute("lang") === "ar" ? "en" : "ar";
+      store(STORE_LANG, next);
+      applyLang(next);
+    });
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+  loadGitHub();
+})();
+</script>
 </body>
 </html>
