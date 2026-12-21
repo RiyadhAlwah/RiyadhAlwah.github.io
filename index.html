@@ -1116,6 +1116,34 @@ html.js-ready .reveal.in { opacity: 1; transform: none; }
   body { color: #000; background: #fff; }
   .glass { border: 1px solid #ddd; box-shadow: none; backdrop-filter: none; }
 }
+
+/* ===== v3 preview: remove generic AI-design tells ===== */
+body{background:var(--bg)!important}body::before,body::after{display:none!important;background:none!important}
+.orb,.grid-bg,.eyebrow,.pill{display:none!important}
+.glass{background:var(--surface)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important;border:1px solid var(--stroke)!important}
+.site-header{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:var(--bg)!important}
+.hero-name{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;color:var(--text)!important;font-size:clamp(3.2rem,9vw,7rem)!important;line-height:.98!important;letter-spacing:-.03em!important}
+[data-theme="light"] .hero-name{color:#14102e!important}
+.section{padding-block:clamp(90px,12vw,160px)!important}
+.section-title{font-size:clamp(2rem,4.5vw,3.4rem)!important;max-width:18ch}
+.btn-primary{background:#6d28d9!important;box-shadow:none!important}
+.btn{box-shadow:none!important}
+.reveal,html.js-ready .reveal{opacity:1!important;transform:none!important;transition:none!important}
+.terminal{transform:none!important;box-shadow:none!important}
+.skill,.project{box-shadow:none!important}
+.skill:hover,.project:hover{transform:none!important;box-shadow:none!important}
+.project::after{display:none!important}
+.skill-icon,.fact-icon{background:transparent!important}
+.skills-grid{grid-template-columns:repeat(12,1fr)!important;gap:0!important;border-top:1px solid var(--stroke)}
+.skills-grid .skill{grid-column:span 4;border:0!important;border-bottom:1px solid var(--stroke)!important;border-radius:0!important;background:transparent!important;padding:34px 26px!important}
+.skills-grid .skill:nth-child(1){grid-column:span 7}
+.skills-grid .skill:nth-child(2){grid-column:span 5}
+.skills-grid .skill:nth-child(4){grid-column:span 5}
+.skills-grid .skill:nth-child(5){grid-column:span 7}
+.featured-grid{grid-template-columns:1fr!important;gap:0!important}
+.featured-grid .project{border:0!important;border-top:1px solid var(--stroke)!important;border-radius:0!important;background:transparent!important;padding:38px 6px!important}
+.featured-grid .project:last-child{border-bottom:1px solid var(--stroke)!important}
+@media(max-width:760px){.skills-grid .skill{grid-column:span 12!important}.hero-name{font-size:clamp(2.7rem,14vw,4.2rem)!important}}
 </style>
 
 <script type="application/ld+json">
