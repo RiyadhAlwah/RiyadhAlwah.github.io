@@ -150,3 +150,96 @@ async function loadGitHub() {
 
 applyLang();
 loadGitHub();
+
+
+/* abu-elias-cursor-reveal: fake cursors reveal hero elements (dark-theme tuned) */
+(() => {
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const start = () => {
+    const originals = new Map();
+    const cursors = [];
+    const timers = [];
+    let done = false;
+    const cleanup = () => {
+      if (done) return;
+      done = true;
+      timers.forEach((t) => { clearTimeout(t); clearInterval(t); });
+      cursors.forEach((c) => c.remove());
+      originals.forEach((orig, el) => {
+        el.style.opacity = orig.opacity;
+        el.style.transition = orig.transition;
+      });
+    };
+    try {
+      timers.push(setTimeout(cleanup, 3000));
+      const selectors = [
+        ".site-header",
+        ".hero .eyebrow",
+        ".hero-title",
+        ".hero-role",
+        ".hero-tagline",
+        ".hero-quote",
+        ".hero-actions > *",
+        ".hero-visual .portrait-card",
+        ".hero-visual .code-card",
+        ".hero-badges .chip"
+      ];
+      const seen = new Set();
+      const elements = [];
+      selectors.forEach((sel) => {
+        document.querySelectorAll(sel).forEach((el) => {
+          if (seen.has(el) || elements.length >= 24) return;
+          const rect = el.getBoundingClientRect();
+          const style = window.getComputedStyle(el);
+          const visible = rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < window.innerHeight && style.display !== "none" && style.visibility !== "hidden" && Number(style.opacity) !== 0;
+          if (!visible) return;
+          seen.add(el);
+          elements.push(el);
+        });
+      });
+      if (!elements.length) { cleanup(); return; }
+      elements.forEach((el) => {
+        originals.set(el, { opacity: el.style.opacity, transition: el.style.transition });
+        el.style.transition = "opacity 0.45s ease";
+        el.style.opacity = "0";
+      });
+      const move = (cursor, x, y) => {
+        cursor.style.left = x + "px";
+        cursor.style.top = y + "px";
+        cursor.style.transform = "rotate(" + (Math.random() * 70 - 35) + "deg)";
+      };
+      for (let i = 0; i < 18; i++) {
+        const cursor = document.createElement("div");
+        cursor.textContent = "\u27A4";
+        cursor.setAttribute("aria-hidden", "true");
+        cursor.style.cssText = "position:fixed;z-index:99999;pointer-events:none;color:#38bdf8;font-size:18px;line-height:1;text-shadow:0 0 8px rgba(56,189,248,.95),0 0 18px rgba(168,85,247,.85),0 0 30px rgba(59,130,246,.7);transition:left .85s cubic-bezier(.22,1,.36,1),top .85s cubic-bezier(.22,1,.36,1),transform .85s ease;will-change:left,top,transform;";
+        move(cursor, Math.random() * window.innerWidth, Math.random() * window.innerHeight);
+        document.body.appendChild(cursor);
+        cursors.push(cursor);
+      }
+      const wander = setInterval(() => {
+        cursors.forEach((cursor) => move(cursor, Math.random() * window.innerWidth, Math.random() * Math.min(window.innerHeight, 720)));
+      }, 650);
+      timers.push(wander);
+      elements.forEach((el, index) => {
+        timers.push(setTimeout(() => {
+          try {
+            const rect = el.getBoundingClientRect();
+            const cursor = cursors[index % cursors.length];
+            if (cursor) move(cursor, rect.left + rect.width / 2, rect.top + Math.min(rect.height / 2, 40));
+            const orig = originals.get(el);
+            el.style.opacity = (orig && orig.opacity) || "1";
+          } catch (err) { cleanup(); }
+        }, 180 + index * 90));
+      });
+      timers.push(setTimeout(cleanup, 180 + elements.length * 90 + 550));
+    } catch (err) {
+      cleanup();
+    }
+  };
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", start, { once: true });
+  } else {
+    start();
+  }
+})();
