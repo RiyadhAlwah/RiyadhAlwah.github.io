@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="Abu Elias Lab — free, private developer utilities that run locally in your browser.">
+  <title>Abu Elias Lab — Developer Tools</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+  <a class="skip-link" href="#workspace" data-i18n="skip">Skip to tools</a>
+  <header class="topbar">
+    <a class="brand" href="../" aria-label="Abu Elias home">
+      <span class="brand-mark">AE</span>
+      <span><strong>Abu Elias Lab</strong><small data-i18n="brandSub">Developer utilities</small></span>
+    </a>
+    <div class="top-actions">
+      <a class="back-link" href="../"><span aria-hidden="true">←</span> <span data-i18n="back">Portfolio</span></a>
+      <button class="icon-button" id="languageToggle" type="button" aria-label="Switch language">ع</button>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Switch theme">☀</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="eyebrow">A small toolbox for everyday coding</span></p>
+        <h1><span data-i18n="titleA">Build faster.</span><br><em data-i18n="titleB">Keep it simple.</em></h1>
+        <p class="intro-text" data-i18n="intro">Handy developer tools, right in your browser. Your input stays on your device — nothing is uploaded.</p>
+        <div class="intro-meta"><span>8 <span data-i18n="toolsCount">tools</span></span><span class="meta-sep">·</span><span data-i18n="freeForever">Free to use</span><span class="meta-sep">·</span><span data-i18n="localOnly">Local processing</span></div>
+      </div>
+      <div class="intro-stamp" aria-hidden="true"><span>AE</span><small>LAB / 001</small></div>
+    </section>
+
+    <section class="lab-layout" id="workspace">
+      <aside class="tool-sidebar">
+        <div class="sidebar-heading"><span data-i18n="toolbox">TOOLBOX</span><span class="tool-count">08</span></div>
+        <nav class="tool-nav" id="toolNav" aria-label="Developer tools">
+          <button class="tool-nav-item active" data-tool="json" type="button"><span class="tool-icon">{ }</span><span><b>JSON</b><small data-i18n="jsonSub">Format & validate</small></span><span class="nav-arrow">↗</span></button>
+          <button class="tool-nav-item" data-tool="base64" type="button"><span class="tool-icon">64</span><span><b>Base64</b><small data-i18n="base64Sub">Encode & decode</small></span><span class="nav-arrow">↗</span></button>
+          <button class="tool-nav-item" data-tool="hash" type="button"><span class="tool-icon">#</span><span><b>Hash</b><small data-i18n="hashSub">SHA digest</small></span><span class="nav-arrow">↗</span></button>
+          <button class="tool-nav-item" data-tool="password" type="button"><span class="tool-icon">✳</span><span><b data-i18n="password">Password</b><small data-i18n="passwordSub">Secure generator</small></span><span class="nav-arrow">↗</span></button>
+          <button class="tool-nav-item" data-tool="regex" type="button"><span class="tool-icon">.*</span><span><b>Regex</b><small data-i18n="regexSub">Test expressions</small></span><span class="nav-arrow">↗</span></button>
+          <button class="tool-nav-item" data-tool="url" type="button"><span class="tool-icon">↗</span><span><b>URL</b><small data-i18n="urlSub">Encode & decode</small></span><span class="nav-arrow">↗</span></button>
+          <button class="tool-nav-item" data-tool="uuid" type="button"><span class="tool-icon">◇</span><span><b>UUID</b><small data-i18n="uuidSub">Create identifiers</small></span><span class="nav-arrow">↗</span></button>
+          <button class="tool-nav-item" data-tool="timestamp" type="button"><span class="tool-icon">◷</span><span><b data-i18n="timestamp">Timestamp</b><small data-i18n="timestampSub">Convert date & time</small></span><span class="nav-arrow">↗</span></button>
+        </nav>
+        <div class="privacy-note"><span class="privacy-icon">⌁</span><div><b data-i18n="privacyTitle">Private by design</b><p data-i18n="privacyText">Tools run locally in your browser. Your data is not sent to a server.</p></div></div>
+      </aside>
+
+      <section class="tool-panel" aria-live="polite">
+        <div class="panel-head">
+          <div><p class="panel-kicker" id="toolKicker">TOOL / 01</p><h2 id="toolTitle">JSON Formatter</h2><p id="toolDescription" class="panel-description">Format, minify and validate JSON.</p></div>
+          <span class="local-badge"><span></span><span data-i18n="runsLocally">RUNS LOCALLY</span></span>
+        </div>
+        <div id="toolContent" class="tool-content"></div>
+        <div class="result-status" id="resultStatus" role="status" aria-live="polite"><span class="status-light"></span><span data-i18n="ready">Ready when you are</span></div>
+      </section>
+    </section>
+    <footer class="lab-footer"><span>© <span id="year"></span> 𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤</span><span data-i18n="footer">Made for developers. No account, no tracking, no fuss.</span><a href="https://github.com/RiyadhAlwah" target="_blank" rel="noopener">GitHub ↗</a></footer>
+  </main>
+  <script src="lab.js" defer></script>
+</body>
+</html>
