@@ -171,7 +171,7 @@ loadGitHub();
       });
     };
     try {
-      timers.push(setTimeout(cleanup, 3000));
+      timers.push(setTimeout(cleanup, 6000));
       const selectors = [
         ".site-header",
         ".hero .eyebrow",
@@ -188,7 +188,7 @@ loadGitHub();
       const elements = [];
       selectors.forEach((sel) => {
         document.querySelectorAll(sel).forEach((el) => {
-          if (seen.has(el) || elements.length >= 24) return;
+          if (seen.has(el) || elements.length >= 18) return;
           const rect = el.getBoundingClientRect();
           const style = window.getComputedStyle(el);
           const visible = rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < window.innerHeight && style.display !== "none" && style.visibility !== "hidden" && Number(style.opacity) !== 0;
@@ -200,7 +200,7 @@ loadGitHub();
       if (!elements.length) { cleanup(); return; }
       elements.forEach((el) => {
         originals.set(el, { opacity: el.style.opacity, transition: el.style.transition });
-        el.style.transition = "opacity 0.45s ease";
+        el.style.transition = "opacity 0.6s ease";
         el.style.opacity = "0";
       });
       const move = (cursor, x, y) => {
@@ -212,14 +212,14 @@ loadGitHub();
         const cursor = document.createElement("div");
         cursor.textContent = "\u27A4";
         cursor.setAttribute("aria-hidden", "true");
-        cursor.style.cssText = "position:fixed;z-index:99999;pointer-events:none;color:#38bdf8;font-size:18px;line-height:1;text-shadow:0 0 8px rgba(56,189,248,.95),0 0 18px rgba(168,85,247,.85),0 0 30px rgba(59,130,246,.7);transition:left .85s cubic-bezier(.22,1,.36,1),top .85s cubic-bezier(.22,1,.36,1),transform .85s ease;will-change:left,top,transform;";
+        cursor.style.cssText = "position:fixed;z-index:99999;pointer-events:none;color:#38bdf8;font-size:28px;line-height:1;text-shadow:0 0 8px rgba(56,189,248,.95),0 0 18px rgba(168,85,247,.85),0 0 30px rgba(59,130,246,.7);transition:left .85s cubic-bezier(.22,1,.36,1),top .85s cubic-bezier(.22,1,.36,1),transform .85s ease;will-change:left,top,transform;";
         move(cursor, Math.random() * window.innerWidth, Math.random() * window.innerHeight);
         document.body.appendChild(cursor);
         cursors.push(cursor);
       }
       const wander = setInterval(() => {
         cursors.forEach((cursor) => move(cursor, Math.random() * window.innerWidth, Math.random() * Math.min(window.innerHeight, 720)));
-      }, 650);
+      }, 300);
       timers.push(wander);
       elements.forEach((el, index) => {
         timers.push(setTimeout(() => {
@@ -230,9 +230,9 @@ loadGitHub();
             const orig = originals.get(el);
             el.style.opacity = (orig && orig.opacity) || "1";
           } catch (err) { cleanup(); }
-        }, 180 + index * 90));
+        }, 400 + index * 220));
       });
-      timers.push(setTimeout(cleanup, 180 + elements.length * 90 + 550));
+      timers.push(setTimeout(cleanup, Math.max(4200, 400 + elements.length * 220 + 600)));
     } catch (err) {
       cleanup();
     }
