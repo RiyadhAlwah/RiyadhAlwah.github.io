@@ -1991,6 +1991,7 @@ window.AE_I18N = {
   function initActiveNav() {
     var links = Array.prototype.slice.call(document.querySelectorAll(".nav-list a"));
     var sections = links
+      .filter(function (link) { return (link.getAttribute("href") || "").charAt(0) === "#"; })
       .map(function (link) { return document.querySelector(link.getAttribute("href")); })
       .filter(Boolean);
     if (!sections.length || !("IntersectionObserver" in window)) return;
