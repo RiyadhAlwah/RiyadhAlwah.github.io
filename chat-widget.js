@@ -9,9 +9,10 @@ const css=`#ae-cs-btn{position:fixed;bottom:20px;inset-inline-start:20px;z-index
 const s=document.createElement('style');s.textContent=css;document.head.appendChild(s);
 document.body.insertAdjacentHTML('beforeend',`<button id="ae-cs-btn" aria-label="خدمة العملاء">🎧</button><div id="ae-cs-box" dir="rtl"><div id="ae-cs-head">𝔸𝕓𝕦 𝔼𝕝𝕚𝕒𝕤 | خدمة العملاء</div><div id="ae-cs-msgs"><div class="ae-m ae-bot">هلا بك 👋 اسألني عن خدمات أبو إلياس أو كيف تطلب مشروعك.</div></div><div id="ae-cs-row"><input id="ae-cs-in" placeholder="اكتب سؤالك..."><button id="ae-cs-send">إرسال</button></div></div>`);
 const box=document.getElementById('ae-cs-box'),msgs=document.getElementById('ae-cs-msgs'),inp=document.getElementById('ae-cs-in');
+const history=[];
 document.getElementById('ae-cs-btn').onclick=()=>{box.style.display=box.style.display==='flex'?'none':'flex';inp.focus()};
 function add(t,c){const d=document.createElement('div');d.className='ae-m '+c;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=1e9;return d}
 async function send(){const v=inp.value.trim();if(!v)return;add(v,'ae-me');inp.value='';const wait=add('...','ae-bot');
-try{const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:v})});const j=await r.json();wait.textContent=j.reply||'كلّم رياض بتيليغرام: t.me/D_Y_4l'}catch(e){wait.textContent='تعذّر الرد الحين. كلّم رياض بتيليغرام: t.me/D_Y_4l'}}
+try{const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:v,history})});const j=await r.json();const reply=j.reply||'كلّم رياض بتيليغرام: t.me/D_Y_4l';wait.textContent=reply;history.push({role:'user',text:v},{role:'assistant',text:reply})}catch(e){const reply='تعذّر الرد الحين. كلّم رياض بتيليغرام: t.me/D_Y_4l';wait.textContent=reply;history.push({role:'user',text:v},{role:'assistant',text:reply})}}
 document.getElementById('ae-cs-send').onclick=send;inp.onkeydown=e=>{if(e.key==='Enter')send()};
 })();
