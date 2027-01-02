@@ -5,13 +5,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://riyadhalwah.github.io/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://riyadhalwah.github.io/?lang=ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riyadhalwah.github.io/"/>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://riyadhalwah.github.io/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadhalwah.github.io/about/</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://riyadhalwah.github.io/blog/</loc><lastmod>2027-01-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://riyadhalwah.github.io/blog/reader-simulator.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://riyadhalwah.github.io/blog/viral-reel-secret.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://riyadhalwah.github.io/blog/chatgpt-knows-you.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://riyadhalwah.github.io/prompts/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://riyadhalwah.github.io/prompts/</loc><lastmod>2027-01-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://riyadhalwah.github.io/lab/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
