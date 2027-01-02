@@ -18,7 +18,7 @@ const css=`#ae-float{position:fixed;bottom:14px;inset-inline-start:14px;z-index:
 #ae-cs-box{position:fixed;bottom:106px;inset-inline-start:14px;z-index:99999;width:min(360px,calc(100vw - 40px));height:480px;max-height:65vh;background:#0f172a;color:#fff;border:1px solid #38bdf866;border-radius:20px;display:none;flex-direction:column;overflow:hidden;font-family:system-ui;box-shadow:0 20px 60px #0009}
 #ae-cs-head{padding:14px;background:linear-gradient(135deg,#0ea5e9,#7c3aed);font-weight:800}
 #ae-cs-msgs{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px}
-.ae-m{max-width:85%;padding:9px 13px;border-radius:15px;line-height:1.7}.ae-bot{background:#1e293b;align-self:flex-start}.ae-me{background:#0284c7;align-self:flex-end}
+.ae-m{white-space:pre-line;max-width:85%;padding:9px 13px;border-radius:15px;line-height:1.7}.ae-bot{background:#1e293b;align-self:flex-start}.ae-me{background:#0284c7;align-self:flex-end}
 .ae-opts{display:flex;flex-wrap:wrap;gap:8px;align-self:flex-start}.ae-opt{border:1px solid #38bdf8;background:#0f172a;color:#7dd3fc;border-radius:999px;padding:8px 14px;cursor:pointer;font-family:inherit;font-weight:700}.ae-opt:hover{background:#0284c7;color:#fff}
 .ae-rating{display:flex;align-items:center;gap:4px;align-self:flex-start;font-weight:700}.ae-star{border:0;background:none;color:#fbbf24;font-size:24px;cursor:pointer;padding:2px;line-height:1}.ae-star:disabled{cursor:default}
 .ae-review{display:flex;flex-direction:column;gap:8px;align-self:stretch}.ae-review input{border:0;border-radius:12px;padding:10px 12px;font-size:15px;font-family:inherit}.ae-review button{align-self:flex-start}
